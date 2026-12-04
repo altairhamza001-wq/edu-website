@@ -19,7 +19,7 @@ body {
 
 header {
   background: #16a34a;
-  padding: 12px 16px; 
+  padding: 12px 16px;
 }
 
 nav a {
@@ -74,3 +74,24 @@ footer {
   padding: 24px 16px;
   border-top: 1px solid var(--border);
 }
+
+/* --- Семинар 15: модули среды --- */
+.btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 14px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: .9rem;
+}
+.btn:hover { opacity: .9; }
+.muted { color: var(--muted); }
+.tbl { width: 100%; border-collapse: collapse; background: var(--card); margin: 12px 0 24px; }
+.tbl th, .tbl td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+.tbl th { background: #eef2ff; }
+.kpis .card h2 { font-size: 2rem; color: var(--accent); margin: 0; }
+.kpis .card p { margin: 0; color: var(--muted); }
+.chart { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px; height: 320px; margin-bottom: 24px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 0; }

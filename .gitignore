@@ -1,0 +1,5 @@
+tools/mac/*.txt
+tools/mac/*.csv
+.DS_Store
+data/nextcloud_activity_log.csv
+tools/*.csv

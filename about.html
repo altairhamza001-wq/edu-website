@@ -3,32 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>О проекте — Мини-образовательный сайт</title>
+  <title>О проекте — Мини-облачная образовательная среда</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
     <nav>
       <a href="index.html">Главная</a>
+      <a href="materials.html">Материалы</a>
       <a href="lessons.html">Уроки</a>
+      <a href="analytics.html">Аналитика</a>
+      <a href="guide.html">Инструкция</a>
       <a href="about.html" class="active">О проекте</a>
     </nav>
   </header>
 
   <main>
     <h1>О проекте</h1>
-    <p>Учебный проект для семинара по облачным технологиям.</p>
-    <h2>Как устроен конвейер</h2>
+    <p>Итоговый проект семинара 15: мини-облачная образовательная среда на бесплатных сервисах.</p>
+
+    <h2>Модули среды</h2>
+    <table class="tbl">
+      <thead><tr><th>Модуль</th><th>Инструмент</th><th>Функции</th></tr></thead>
+      <tbody>
+        <tr><td>Хранение данных</td><td>Nextcloud в Docker</td><td>Материалы курса, сдача отчётов, права по группе</td></tr>
+        <tr><td>Совместная работа</td><td>Nextcloud Text, комментарии, версии</td><td>Одновременное редактирование</td></tr>
+        <tr><td>Мониторинг</td><td>Журнал oc_activity → <code>monitor_nextcloud.py</code></td><td>Фиксация действий пользователей</td></tr>
+        <tr><td>Аналитика</td><td>Google Sheets + дашборд Chart.js</td><td>Оценки, активность, корреляция</td></tr>
+        <tr><td>Уведомления</td><td>Nextcloud Notifications</td><td>Объявления и сроки сдачи</td></tr>
+        <tr><td>Публикация</td><td>GitHub Pages + Actions</td><td>Сайт курса, инструкция</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Как устроен конвейер публикации</h2>
     <ol class="lessons">
-      <li>Студент делает <code>git push</code> в ветку <code>main</code>.</li>
+      <li>Преподаватель делает <code>git push</code> в ветку <code>main</code>.</li>
       <li>GitHub Actions запускает job <code>lint</code> — проверку HTML через HTMLHint.</li>
       <li>Если проверка прошла, запускается job <code>deploy</code>.</li>
-      <li>Файлы публикуются в ветку <code>gh-pages</code>, откуда их раздает GitHub Pages.</li>
+      <li>Файлы публикуются в ветку <code>gh-pages</code>, откуда их раздаёт GitHub Pages.</li>
     </ol>
   </main>
 
   <footer>
-    <p>Семинар 10 · CI/CD: GitHub Actions + GitHub Pages</p>
+    <p>Семинар 15 · Мини-облачная образовательная среда · Nextcloud + Google Sheets + GitHub Pages</p>
   </footer>
 </body>
 </html>
