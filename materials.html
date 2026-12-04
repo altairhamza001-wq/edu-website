@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Материалы — Мини-облачная образовательная среда</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="materials.html" class="active">Материалы</a>
+      <a href="lessons.html">Уроки</a>
+      <a href="analytics.html">Аналитика</a>
+      <a href="guide.html">Инструкция</a>
+      <a href="about.html">О проекте</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Учебные материалы</h1>
+    <p>Все файлы лежат в облачном хранилище Nextcloud в папке <code>Облачные_технологии</code>.
+      Адрес среды на компьютере преподавателя: <code>http://localhost:8080</code> (в аудитории — адрес сервера преподавателя).</p>
+
+    <h2>Лекции</h2>
+    <ol class="lessons">
+      <li><strong>Введение в облачные технологии.</strong> NIST, IaaS/PaaS/SaaS, модели развёртывания.</li>
+      <li><strong>Контейнеризация и Docker.</strong> Образ, контейнер, том, порт; запуск Nextcloud.</li>
+      <li><strong>Облачное хранилище и совместная работа.</strong> Общий доступ, права, версии.</li>
+      <li><strong>Мониторинг и аналитика.</strong> ThingSpeak, Google Sheets, журнал активности.</li>
+    </ol>
+
+    <h2>Лабораторные работы</h2>
+    <table class="tbl">
+      <thead><tr><th>№</th><th>Тема</th><th>Где сдавать</th><th>Баллы</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Работа с облачным хранилищем</td><td>03_Отчёты_студентов</td><td>10</td></tr>
+        <tr><td>2</td><td>Совместное редактирование</td><td>04_Совместные_документы</td><td>10</td></tr>
+        <tr><td>3</td><td>Мониторинг (ThingSpeak / Google Sheets)</td><td>03_Отчёты_студентов</td><td>10</td></tr>
+        <tr><td>—</td><td>Итоговый тест</td><td>—</td><td>30</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Структура папки курса</h2>
+    <table class="tbl">
+      <thead><tr><th>Папка</th><th>Содержимое</th><th>Права студентов</th></tr></thead>
+      <tbody>
+        <tr><td>01_Лекции</td><td>Конспекты лекций (.md)</td><td>чтение</td></tr>
+        <tr><td>02_Лабораторные</td><td>Задания</td><td>чтение</td></tr>
+        <tr><td>03_Отчёты_студентов</td><td>Шаблон и сданные отчёты</td><td>чтение и запись</td></tr>
+        <tr><td>04_Совместные_документы</td><td>Глоссарий, доска вопросов</td><td>чтение и запись</td></tr>
+        <tr><td>05_Аналитика</td><td>Выгрузки мониторинга (CSV)</td><td>чтение</td></tr>
+      </tbody>
+    </table>
+    <p>Таблица аналитики в Google Sheets: <a href="https://docs.google.com/spreadsheets/d/1Tqy1nKU4YArNdV4RUKbGcRB-jOwpMC0ICgL3k3qbifg/edit">открыть</a> (доступ выдаёт преподаватель).</p>
+  </main>
+
+  <footer>
+    <p>Семинар 15 · Мини-облачная образовательная среда · Nextcloud + Google Sheets + GitHub Pages</p>
+  </footer>
+</body>
+</html>

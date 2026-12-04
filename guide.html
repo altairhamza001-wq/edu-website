@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Инструкция — Мини-облачная образовательная среда</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="materials.html">Материалы</a>
+      <a href="lessons.html">Уроки</a>
+      <a href="analytics.html">Аналитика</a>
+      <a href="guide.html" class="active">Инструкция</a>
+      <a href="about.html">О проекте</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Инструкция для студентов</h1>
+
+    <h2 id="login">1. Вход в среду</h2>
+    <ol class="lessons">
+      <li>Откройте адрес Nextcloud, который дал преподаватель (на его компьютере — <code>http://localhost:8080</code>).</li>
+      <li>Введите логин (<code>student01</code> … <code>student12</code>) и выданный пароль.</li>
+      <li>При первом входе смените пароль: аватар → <em>Настройки</em> → <em>Безопасность</em>.</li>
+      <li>Мобильный и десктоп-клиент: <a href="https://nextcloud.com/install/">nextcloud.com/install</a>, адрес сервера тот же.</li>
+    </ol>
+
+    <h2 id="files">2. Материалы и сдача работ</h2>
+    <ol class="lessons">
+      <li>Приложение <em>Файлы</em> → папка <code>Облачные_технологии</code> (раздел «Общие со мной»).</li>
+      <li>Лекции и задания читайте прямо в браузере (встроенный просмотр Markdown и PDF).</li>
+      <li>Для сдачи скопируйте <code>Шаблон_отчёта.md</code> в <code>03_Отчёты_студентов</code> и назовите
+        <code>ЛР№_Фамилия.md</code>. Скриншоты загружайте кнопкой «+ Новый» → «Загрузить файл».</li>
+      <li>Не удаляйте и не переименовывайте чужие файлы — все действия видны в журнале активности.</li>
+    </ol>
+
+    <h2 id="collab">3. Совместное редактирование</h2>
+    <ol class="lessons">
+      <li>Откройте файл из <code>04_Совместные_документы</code> — редактор Text позволяет работать одновременно,
+        правки одногруппников видны в реальном времени.</li>
+      <li>Комментарии: «…» у файла → <em>Подробности</em> → вкладка <em>Комментарии</em>.</li>
+      <li>История: вкладка <em>Версии</em> — можно посмотреть и восстановить предыдущее состояние.</li>
+      <li>Альтернатива: Google Docs / Microsoft 365 по ссылке преподавателя.</li>
+    </ol>
+
+    <h2 id="notify">4. Уведомления</h2>
+    <ul class="lessons">
+      <li>Колокольчик вверху Nextcloud — новые материалы, сроки сдачи, файлы, которыми с вами поделились.</li>
+      <li>Почтовые уведомления включаются в <em>Настройки</em> → <em>Уведомления</em>.</li>
+    </ul>
+
+    <h2 id="lab3">5. Мониторинг (ЛР 3)</h2>
+    <ol class="lessons">
+      <li>Создайте бесплатный канал на <a href="https://thingspeak.mathworks.com/">ThingSpeak</a> с полями
+        <code>temperature</code> и <code>humidity</code>.</li>
+      <li>Отправьте данные запросом <code>https://api.thingspeak.com/update?api_key=WRITE_KEY&amp;field1=22.5&amp;field2=40</code>.</li>
+      <li>Экспортируйте CSV, импортируйте в Google Sheets, постройте график, нажмите «Анализ данных» (Explore).</li>
+    </ol>
+
+    <h2 id="faq">6. Частые вопросы</h2>
+    <ul class="lessons">
+      <li><strong>Удалил файл.</strong> <em>Файлы</em> → <em>Удалённые файлы</em> → «Восстановить».</li>
+      <li><strong>Нет папки курса.</strong> Проверьте «Общие со мной»; если пусто — напишите преподавателю.</li>
+      <li><strong>Забыл пароль.</strong> Пароль сбрасывает преподаватель (администратор среды).</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Семинар 15 · Мини-облачная образовательная среда · Nextcloud + Google Sheets + GitHub Pages</p>
+  </footer>
+</body>
+</html>

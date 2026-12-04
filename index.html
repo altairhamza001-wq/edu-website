@@ -3,42 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Мини-образовательный сайт</title>
+  <title>Главная — Мини-облачная образовательная среда</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
     <nav>
       <a href="index.html" class="active">Главная</a>
-      <a href="lessons.html">Урокиasfafafafaf</a>
+      <a href="materials.html">Материалы</a>
+      <a href="lessons.html">Уроки</a>
+      <a href="analytics.html">Аналитика</a>
+      <a href="guide.html">Инструкция</a>
       <a href="about.html">О проекте</a>
     </nav>
   </header>
 
   <main>
-    <h1>Мини-образовательный сайт</h1>
-    <p>Привет, студенты!</p>
-    <p>Этот сайт автоматически публикуется на GitHub Pages с помощью GitHub Actions
-      при каждом push в ветку <code>main</code>.</p>
+    <h1>Мини-облачная образовательная среда</h1>
+    <p>Курс «Облачные технологии». Здесь собраны все сервисы среды: облачное хранилище с материалами,
+      совместная работа над документами, мониторинг активности и аналитика успеваемости.</p>
 
     <section class="cards">
       <article class="card">
-        <h2>CI</h2>
-        <p>Непрерывная интеграция: при каждом изменении код проверяется автоматически (HTMLHint).</p>
+        <h2>☁️ Хранилище</h2>
+        <p>Nextcloud (Docker): лекции, лабораторные, сдача отчётов. Доступ по группе <code>students</code>.</p>
+        <a class="btn" href="materials.html">Материалы</a>
       </article>
       <article class="card">
-        <h2>CD</h2>
-        <p>Непрерывная доставка: после успешной проверки сайт публикуется без ручных действий.</p>
+        <h2>✍️ Совместная работа</h2>
+        <p>Одновременное редактирование документов в Nextcloud Text, комментарии и история версий.</p>
+        <a class="btn" href="guide.html#collab">Как работать</a>
       </article>
       <article class="card">
-        <h2>Pages</h2>
-        <p>GitHub Pages — бесплатный хостинг статических сайтов прямо из репозитория.</p>
+        <h2>📈 Мониторинг и аналитика</h2>
+        <p>Журнал активности Nextcloud → CSV → Google Sheets: оценки, активность, графики, «Анализ данных».</p>
+        <a class="btn" href="analytics.html">Дашборд</a>
+      </article>
+      <article class="card">
+        <h2>🔔 Уведомления</h2>
+        <p>Уведомления Nextcloud о новых материалах и сроках сдачи, оповещения об общих файлах.</p>
+        <a class="btn" href="guide.html#notify">Подробнее</a>
+      </article>
+      <article class="card">
+        <h2>🌐 Публикация</h2>
+        <p>Этот сайт: GitHub Pages + GitHub Actions (проверка HTMLHint и автоматический деплой).</p>
+        <a class="btn" href="about.html">Как устроено</a>
       </article>
     </section>
   </main>
 
   <footer>
-    <p>Семинар 10 · CI/CD: GitHub Actions + GitHub Pages</p>
+    <p>Семинар 15 · Мини-облачная образовательная среда · Nextcloud + Google Sheets + GitHub Pages</p>
   </footer>
 </body>
 </html>

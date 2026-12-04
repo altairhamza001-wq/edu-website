@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Аналитика — Мини-облачная образовательная среда</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="materials.html">Материалы</a>
+      <a href="lessons.html">Уроки</a>
+      <a href="analytics.html" class="active">Аналитика</a>
+      <a href="guide.html">Инструкция</a>
+      <a href="about.html">О проекте</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Аналитика среды</h1>
+    <p class="muted">Оценки и недельная активность — демонстрационные данные группы из 12 студентов
+      (<code>tools/generate_demo_data.py</code>). Блок «Мониторинг Nextcloud» — реальные события из журнала
+      сервера (<code>tools/monitor_nextcloud.py</code>).</p>
+
+    <section class="cards kpis">
+      <article class="card"><h2 id="k-avg">—</h2><p>средний итог, % от 60</p></article>
+      <article class="card"><h2 id="k-act">—</h2><p>действий в среде за 6 недель</p></article>
+      <article class="card"><h2 id="k-cor">—</h2><p>корреляция «активность — итог»</p></article>
+      <article class="card"><h2 id="k-nc">—</h2><p>событий в журнале Nextcloud</p></article>
+    </section>
+
+    <h2>Итоговый балл студентов</h2>
+    <div class="chart"><canvas id="c-grades"></canvas></div>
+    <h2>Активность группы по неделям</h2>
+    <div class="chart"><canvas id="c-weeks"></canvas></div>
+    <h2>Активность и успеваемость</h2>
+    <div class="chart"><canvas id="c-scatter"></canvas></div>
+    <h2>Мониторинг Nextcloud: события по типам</h2>
+    <div class="chart"><canvas id="c-nc"></canvas></div>
+  </main>
+
+  <footer>
+    <p>Семинар 15 · Мини-облачная образовательная среда · Nextcloud + Google Sheets + GitHub Pages</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="js/analytics.js"></script>
+</body>
+</html>

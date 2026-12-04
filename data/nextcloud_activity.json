@@ -1,0 +1,16 @@
+{
+ "generated": "2026-12-04T14:31",
+ "events": 202,
+ "by_type": {
+  "file_created": 141,
+  "contacts": 4,
+  "calendar_event": 4,
+  "calendar": 4,
+  "file_changed": 8,
+  "circles_as_member": 16,
+  "group_settings": 16,
+  "shared": 6,
+  "forms_newshare": 2,
+  "forms_newsubmission": 1
+ }
+}
