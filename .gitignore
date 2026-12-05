@@ -3,3 +3,6 @@ tools/mac/*.csv
 .DS_Store
 data/nextcloud_activity_log.csv
 tools/*.csv
+telegram_bot/.env
+telegram_bot/__pycache__/
+telegram_bot/.env.chats

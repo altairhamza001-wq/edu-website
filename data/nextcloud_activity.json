@@ -1,16 +1,17 @@
 {
- "generated": "2026-12-04T14:31",
- "events": 202,
+ "generated": "2026-12-05T12:55",
+ "events": 303,
  "by_type": {
-  "file_created": 141,
-  "contacts": 4,
-  "calendar_event": 4,
-  "calendar": 4,
-  "file_changed": 8,
+  "file_created": 212,
+  "contacts": 6,
+  "calendar_event": 6,
+  "calendar": 6,
+  "file_changed": 17,
   "circles_as_member": 16,
   "group_settings": 16,
-  "shared": 6,
+  "shared": 10,
   "forms_newshare": 2,
-  "forms_newsubmission": 1
+  "forms_newsubmission": 1,
+  "deck": 11
  }
 }
